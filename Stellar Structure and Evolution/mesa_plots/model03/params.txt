@@ -1,0 +1,2 @@
+Mass(M_sun):0.5
+Metal: 0.1
